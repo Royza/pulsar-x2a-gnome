@@ -1,0 +1,7 @@
+{
+  "uuid": "pulsar-x2a@bazzite.local",
+  "name": "Pulsar X2A Custom",
+  "description": "GNOME controls for Pulsar X2A Custom battery, settings, and button bindings.",
+  "shell-version": ["50"],
+  "version": 7
+}

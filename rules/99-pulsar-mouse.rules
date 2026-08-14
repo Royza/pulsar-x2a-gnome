@@ -1,0 +1,4 @@
+SUBSYSTEM=="usb", ATTR{idVendor}=="3554", ATTR{idProduct}=="f508", MODE="0660", GROUP="wheel", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="f508", MODE="0660", GROUP="wheel", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="3554", ATTR{idProduct}=="f507", MODE="0660", GROUP="wheel", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="f507", MODE="0660", GROUP="wheel", TAG+="uaccess"

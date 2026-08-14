@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.shell-extension.zip
+
+# Local investigation material; not part of the distributable project.
+Pulsar_Mouse_Battery_Linux_Bazzite_Codex_Brief.pdf
+
+# Editor and desktop metadata.
+.idea/
+.vscode/
+*~
+.DS_Store

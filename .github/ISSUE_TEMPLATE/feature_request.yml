@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement to the CLI or GNOME extension
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Mouse model and USB ID
+      placeholder: Pulsar X2A Custom Mouse, 3554:f507

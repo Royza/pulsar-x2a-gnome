@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+script="${BASH_SOURCE[0]}"
+while [ -L "$script" ]; do
+  dir="$(cd -P -- "$(dirname -- "$script")" && pwd)"
+  script="$(readlink "$script")"
+  case "$script" in
+    /*) ;;
+    *) script="$dir/$script" ;;
+  esac
+done
+
+repo_dir="$(cd -P -- "$(dirname -- "$script")" && pwd)"
+exec python3 "$repo_dir/pulsar_battery/cli.py" "$@"

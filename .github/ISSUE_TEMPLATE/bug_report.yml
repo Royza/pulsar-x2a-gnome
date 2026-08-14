@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem with the CLI or GNOME extension
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: checkboxes
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed usernames, hostnames, serial numbers, tokens, and unrelated logs.
+          required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection mode
+      options: [Wired (3554:f507), Wireless receiver (3554:f508)]
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Distribution and GNOME Shell version
+      placeholder: Bazzite GNOME, GNOME Shell 50
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem
+      description: Explain what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitized diagnostics
+      description: Include only relevant, privacy-scrubbed output.
+      render: shell
